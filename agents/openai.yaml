@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计作品集 · AI 协作复盘"
+  short_description: "从项目对话与界面提炼设计判断，生成中文图文作品集与可回放的交互版"
+  default_prompt: "用 $ux-casebook 把当前项目整理成设计作品集，讲清 AI 帮了什么、我为什么这样选、如何验证，并沿用小再的图文风格。"

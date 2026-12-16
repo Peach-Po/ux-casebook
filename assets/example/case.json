@@ -1,0 +1,285 @@
+{
+  "project": "页间 · 阅读清单（虚构示例）",
+  "brand": "R.",
+  "theme": {
+    "day": "#985328",
+    "night": "#F2C99D"
+  },
+  "media": {
+    "list": "media/list.png",
+    "archive": "media/archive.png",
+    "undo": "media/undo.png",
+    "dialog": "media/dialog.png",
+    "tiles": "media/tiles.png",
+    "dots": "media/dots.png",
+    "enter": "media/enter.png",
+    "after": "media/after.png"
+  },
+  "pages": [
+    {
+      "type": "cover",
+      "label": "交互设计练习",
+      "title": "读过的文章，\n也能轻松找回",
+      "accent": "也能轻松找回",
+      "hero": "undo",
+      "lead": "文章归档后从列表消失，误点了怎么办？\n我把确认弹窗和归档后撤销放在同一条路径里比较。",
+      "items": [
+        {
+          "label": "选择文章",
+          "image": "list"
+        },
+        {
+          "label": "执行归档",
+          "image": "undo"
+        },
+        {
+          "label": "移回待读",
+          "image": "archive"
+        }
+      ],
+      "footer": "虚构项目，仅示范版式与写法。文中方案与时序均为练习设定，未进行用户测试。",
+      "tag": "CASE STUDY"
+    },
+    {
+      "type": "decisions",
+      "label": "设计判断",
+      "title": "归档前，要问一次吗？",
+      "accent": "要问一次吗？",
+      "lead": "我让 AI 试做三种归档方式。\n我关心归档要几步，误触后能否恢复。",
+      "items": [
+        {
+          "label": "先确认",
+          "image": "dialog",
+          "ai": "给每次归档加上确认弹窗。",
+          "choice": "文章随时能恢复，我把确认留给永久删除。"
+        },
+        {
+          "label": "把操作收进菜单",
+          "image": "dots",
+          "ai": "把归档放进每行的更多菜单。",
+          "choice": "每次都要先展开菜单，我保留行内入口。"
+        },
+        {
+          "label": "完成后允许撤销",
+          "image": "undo",
+          "ai": "把撤销操作放进归档提示。",
+          "choice": "选择这版，同时保留稍后恢复的路径。"
+        }
+      ],
+      "footer": "判断依据　　区分可逆与不可逆的操作，再决定是否需要打断用户。",
+      "tag": "DESIGN DECISIONS",
+      "notes": "确认弹窗每次都要打断阅读。把归档收进菜单，又多了一次查找。我选择在文章旁保留入口，归档完成后提供撤销。如果错过了提示，还可以从归档列表恢复。"
+    },
+    {
+      "type": "style",
+      "label": "视觉定义",
+      "title": "留出空间，\n让标题先被看见",
+      "accent": "让标题先被看见",
+      "hero": "list",
+      "items": [
+        {
+          "label": "让读者按时间选文章",
+          "text": "我把预计阅读时长放在标题下方，\n读者在列表里就能判断哪篇来得及读。"
+        },
+        {
+          "label": "把暖色留给入口",
+          "text": "归档入口和添加按钮沿用杏色，\n日期与辅助信息退到灰色。"
+        }
+      ],
+      "palette": [
+        {
+          "color": "#171C20",
+          "label": "炭黑 · 底色"
+        },
+        {
+          "color": "#A5B0B0",
+          "label": "浅灰 · 辅助"
+        },
+        {
+          "color": "#F4CE9F",
+          "label": "杏色 · 操作"
+        }
+      ],
+      "footer": "我让封面和文字各占一列，阅读顺序保持一致。",
+      "tag": "VISUAL DIRECTION"
+    },
+    {
+      "type": "sequence",
+      "label": "操作路径",
+      "title": "从待读到已归档",
+      "accent": "已归档",
+      "lead": "我用同一篇文章检查三个状态。\n文章离开待读清单后，还能从哪里找回？",
+      "items": [
+        {
+          "label": "找到入口",
+          "image": "list",
+          "text": "每一行都保留归档入口。"
+        },
+        {
+          "label": "立即撤销",
+          "image": "undo",
+          "text": "提示中直接给出恢复动作。"
+        },
+        {
+          "label": "稍后恢复",
+          "image": "archive",
+          "text": "提示消失后，还可以从已归档移回。"
+        }
+      ],
+      "footer": "原型走查　　验证时还要检查空清单与长标题的表现。",
+      "tag": "USER FLOW"
+    },
+    {
+      "type": "sequence",
+      "label": "状态反馈",
+      "tone": "dark",
+      "title": "列表变了，文章去哪了？",
+      "accent": "文章去哪了？",
+      "lead": "只让文章消失，读者无从判断它去了哪里。\n加上反馈后，归档状态与恢复入口一起出现。",
+      "items": [
+        {
+          "label": "只有列表更新",
+          "image": "after",
+          "text": "文章离开了待读列表，没有说明去向。"
+        },
+        {
+          "label": "补上归档反馈",
+          "image": "undo",
+          "text": "提示说明发生了什么，并提供撤销操作。"
+        }
+      ],
+      "tag": "FEEDBACK"
+    },
+    {
+      "type": "timeline",
+      "label": "动效时序",
+      "title": "列表收拢，撤销提示跟上",
+      "accent": "撤销提示跟上",
+      "tone": "dark",
+      "lead": "用时间轴检查反馈入场的先后顺序。\n提示保留多久，还需要另行测试。",
+      "items": [
+        {
+          "label": "触发归档",
+          "image": "list"
+        },
+        {
+          "label": "列表收拢",
+          "image": "after"
+        },
+        {
+          "label": "提示入场",
+          "image": "enter"
+        },
+        {
+          "label": "撤销可用",
+          "image": "undo"
+        }
+      ],
+      "tracks": [
+        {
+          "label": "列表收拢",
+          "start": 0,
+          "duration": 0.18
+        },
+        {
+          "label": "提示上移",
+          "start": 0.09,
+          "duration": 0.22
+        },
+        {
+          "label": "文字显现",
+          "start": 0.16,
+          "duration": 0.15
+        }
+      ],
+      "footer": "虚构练习参数，仅用于演示轨道的起点、长度与重叠关系。",
+      "tag": "MOTION TIMELINE"
+    },
+    {
+      "type": "decisions",
+      "tone": "light",
+      "label": "交互取舍",
+      "title": "错过撤销提示，怎么找回？",
+      "accent": "怎么找回？",
+      "lead": "读者可能当场发现点错了，也可能过几天才发现。\n这两种情境需要不同的恢复入口。",
+      "items": [
+        {
+          "label": "提示出现时",
+          "image": "undo",
+          "ai": "把撤销按钮与状态提示放在一起。",
+          "choice": "归档后可以立即撤销，省去查找入口。"
+        },
+        {
+          "label": "提示消失后",
+          "image": "archive",
+          "ai": "补全归档列表和恢复路径。",
+          "choice": "在已归档列表保留「移回待读」，随时能恢复。"
+        }
+      ],
+      "footer": "待验证　　提示出现时若用户正在连续归档，怎样说明将要撤销的是哪一篇？",
+      "tag": "INTERACTION"
+    },
+    {
+      "type": "compare",
+      "label": "方案对照",
+      "title": "让常用动作靠近文章",
+      "accent": "靠近文章",
+      "lead": "同样三篇文章，分别试排为封面墙、折叠菜单和行内操作。",
+      "items": [
+        {
+          "label": "大封面",
+          "image": "tiles",
+          "text": "标题的可用宽度更小"
+        },
+        {
+          "label": "更多菜单",
+          "image": "dots",
+          "text": "每次操作先展开菜单"
+        },
+        {
+          "label": "保留行内归档",
+          "image": "list",
+          "text": "标题、阅读时长和入口在同一行内完成对照。"
+        }
+      ],
+      "footer": "舍弃大封面，给文章标题和归档入口让出空间。",
+      "tag": "COMPARISON"
+    },
+    {
+      "type": "flow",
+      "label": "项目总结",
+      "title": "从入口到恢复，怎么选？",
+      "accent": "误触后能否找回",
+      "conclusion": "AI 帮我试出不同方案，取舍看两点。平时能否少点一次，误触后能否找回？",
+      "items": [
+        {
+          "label": "比较入口",
+          "image": "dots",
+          "ai": "试排两种入口",
+          "choice": "我保留行内操作"
+        },
+        {
+          "label": "推敲确认",
+          "image": "dialog",
+          "ai": "模拟确认弹窗",
+          "choice": "我先检查操作能否恢复"
+        },
+        {
+          "label": "调整反馈",
+          "image": "undo",
+          "ai": "补上撤销动作",
+          "choice": "我把去向和撤销放在一起"
+        },
+        {
+          "label": "补全恢复",
+          "image": "archive",
+          "ai": "串起移回流程",
+          "choice": "我还要验证提示消失后的路径"
+        }
+      ],
+      "footer": "示例仅供排版与流程测试，不代表真实产品成果。",
+      "tag": "DESIGN REVIEW",
+      "notes": "先试排两种入口，再用弹窗模拟确认步骤。我保留行内归档，让撤销与操作结果同时出现。最后检查提示消失后能否恢复。下一步需要请读者试用，观察能否独立找回文章。"
+    }
+  ]
+}
